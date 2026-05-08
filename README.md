@@ -1,69 +1,72 @@
 <!--
 Credits and references used in this README:
-
-1) Layout & inspiration:
-   https://github.com/abhisheknaiidu/awesome-github-profile-readme
-
-2) Skill icons (SVG badges):
-   https://github.com/tandpfun/skill-icons
-
-3) GitHub stats card:
-   https://github.com/anuraghazra/github-readme-stats
+1) Skill icons (SVG badges): https://github.com/tandpfun/skill-icons
+2) GitHub stats card: https://github.com/anuraghazra/github-readme-stats
 -->
 
-# ☁️ Justine Jurel Valenzuela  
-**`Aspiring Cloud & DevOps Engineer | Former Site Reliability Engineer | Currently Upskilling in AWS`**
+# Justine Jurel Valenzuela
+
+**`Full Stack Developer & AI Automation Specialist · n8n · Supabase · React · Building UIs connected to smart workflows`**
 
 ---
 
-## 🧠 About Me
-- Former **Site Reliability Engineer** passionate about system reliability, uptime, and automation  
-- Currently following the **AWS Practitioner Roadmap at NextWork** to strengthen my cloud and DevOps skills  
-- Interested in **building scalable, secure, and automated cloud infrastructures**  
-- Lifelong learner — I share my journey, labs, and progress publicly to inspire others growing in tech  
+## About me
+
+I'm a Full Stack Developer and AI Automation Specialist based in the Philippines. I build end-to-end systems — clean, responsive frontends connected to automated backend workflows.
+
+Previously a Site Reliability Engineer (CKA certified), I now focus on building internal tools, client portals, and automation pipelines for nonprofits and small businesses. My background in infrastructure and systems reliability means I build things that don't just work — they hold up.
+
+- 🔧 Automation: n8n workflows, Slack/Asana integrations, REST API pipelines
+- 🗄️ Backend: Supabase, PostgreSQL, row-level security, auth flows
+- 🌐 Frontend: HTML, CSS, JavaScript, React — built from real design files
+- ☁️ Infrastructure: Kubernetes (CKA certified), Linux, Git, CI/CD
 
 ---
 
-## ⚙️ Skill Stack
-<!-- Skill icons provided by skill-icons. Full list: https://github.com/tandpfun/skill-icons -->
-[![My Skills](https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,github,git,html,css,javascript,python,bash,vscode&theme=light)](https://skillicons.dev)
+## Tech stack
 
-<!-- **Also familiar with**: CI/CD (GitHub Actions, Jenkins), Networking (VPC, IAM, Route 53), Cloud Monitoring (CloudWatch, Grafana), and Infrastructure as Code (CloudFormation). -->
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,tailwind,supabase,postgres,git,github,linux,kubernetes,vscode&theme=light)](https://skillicons.dev)
 
 ---
 
-## 🚀 Projects – Showcase  
+## Projects
 
-Here are the AWS labs I’ve completed as part of my **NextWork AWS Practitioner Roadmap**:
+Most of my recent work is private — I build production systems for real organizations and client work stays confidential.
 
-- [Day 1 – AWS S3 Static Website Hosting](https://github.com/valenzuelajustinejurel/aws-practitioner-projects/tree/main/host_a_website_on_amazons3)  
-  *Deployed a static website using Amazon S3 with bucket policies and public access configuration.*
+**Public work in progress:**
 
-- [Day 2 – Visualize data with QuickSight](https://github.com/valenzuelajustinejurel/aws-practitioner-projects/tree/main/visualize_data_with_quicksight)  
-  *Created interactive data visualizations in Amazon QuickSight using S3 datasets.*
+- [`frontend-mentor-challenges`](https://github.com/valenzuelajustinejurel/frontend-mentor-challenges) — Building Frontend Mentor challenges from scratch to grow my frontend fundamentals publicly. Each challenge is deployed and linked.
 
-*(More projects coming soon…)* ☁️
-
+*(More coming soon — I build in the open as much as client constraints allow.)*
 
 ---
 
-## 📊 GitHub Stats
+## GitHub stats
+
 ![Justine's GitHub stats](https://github-readme-stats.vercel.app/api?username=valenzuelajustinejurel&show_icons=true&theme=tokyonight&count_private=true)
 
 ---
 
-## 🔗 Links
-- [**Portfolio**](https://learn.nextwork.org/sparkling_silver_zealous_persimmon/portfolio)  
-- [**LinkedIn**](https://www.linkedin.com/in/justine-jurel-valenzuela-2016812aa/)  
-- [**Contact**](mailto:valenzuela.justinejurel@gmail.com)  
+## Currently
 
-<a href="https://www.linkedin.com/in/justine-jurel-valenzuela-2016812aa/" target="blank">
+- 🌱 Deepening frontend skills through project-based learning — no AI writing code, just me and the problem
+- ⚡ Building automation systems with n8n + Supabase
+- 🎯 Working toward full stack + automation freelance work, with a long-term goal of Taiwan-based opportunities
+
+---
+
+## Links
+
+- [LinkedIn](https://www.linkedin.com/in/justine-jurel-valenzuela-2016812aa/)
+- [Contact](mailto:valenzuela.justinejurel@gmail.com)
+
+<a href="https://www.linkedin.com/in/justine-jurel-valenzuela-2016812aa/">
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
 </a>
-<a href="https://github.com/valenzuelajustinejurel" target="blank">
+<a href="https://github.com/valenzuelajustinejurel">
   <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
 </a>
 
 ---
 
-✨ *Always learning, always building — one cloud project at a time.* ☁️
+*Always learning, always building — one real project at a time.*
